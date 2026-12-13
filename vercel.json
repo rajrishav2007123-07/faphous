@@ -1,0 +1,14 @@
+{
+  "builds": [
+    {
+      "src": "FapPlayer.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "FapPlayer.py"
+    }
+  ]
+}
